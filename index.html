@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>JURASSIC: Project Extinction</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<canvas id="game"></canvas>
+<div id="vignette"></div>
+<div id="hud">
+  <div id="topbar"><div id="objective"><small>AKTUÁLNÍ ÚKOL</small><b id="objectiveText">Prozkoumej ostrov</b></div><div id="compass"><span>W</span><b id="heading">N</b><span>E</span></div></div>
+  <div id="suit"><div class="portrait">L</div><div><b>LOGAN</b><div class="bar"><i id="healthBar"></i></div><div class="bar energy"><i id="energyBar"></i></div></div></div>
+  <div id="weapon"><b id="ammo">30 / 180</b><span id="weaponName">VX-9 RIFLE</span></div>
+  <div id="minimap"><canvas id="map" width="180" height="180"></canvas><div class="mapLabel">KARTA OSTROVA</div></div>
+  <div id="mode"><b id="modeName">ARMOR</b><small>CTRL / číselník</small></div>
+  <div id="interact">E</div>
+  <div id="crosshair"></div>
+  <div id="missionFeed"></div>
+  <div id="touchMove"><i></i></div>
+  <div id="touchFire">⚡</div>
+</div>
+<div id="menu" class="screen active">
+  <div class="noise"></div><div class="title"><small>BRAVO 6 // BLACKSITE 2042</small><h1>JURASSIC</h1><h2>PROJECT EXTINCTION</h2></div>
+  <button id="startBtn">PROVÉST VÝSADEK</button>
+  <div class="menuFoot">REAL-TIME 3D • TOP-DOWN • ČESKÝ PŘEKLAD</div>
+</div>
+<div id="cinematic" class="screen"><div id="cinematicText"><small>2042 // KATABAJSKÝ ARCHIPEL</small><h2></h2><p></p></div><button id="skipBtn">PŘESKOČIT</button></div>
+<div id="inventory" class="screen"><div class="panel"><h2>INVENTÁŘ</h2><div id="invGrid"></div><button class="closeBtn">ZAVŘÍT [I]</button></div></div>
+<div id="pause" class="screen"><div class="panel"><h2>POZASTAVENO</h2><button id="resumeBtn">POKRAČOVAT</button><button id="restartBtn">ZAČÍT ODZAČÁTKU</button></div></div>
+<div id="damageFlash"></div>
+<script src="game.js"></script>
+</body></html>
